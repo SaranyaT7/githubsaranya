@@ -24,3 +24,4 @@ This line was added directly in GitHub.
 
 This line was added in Notepad++
 
+#Squash Practice1

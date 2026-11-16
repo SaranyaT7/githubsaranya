@@ -27,3 +27,7 @@ This line was added in Notepad++
 #Squash Practice1
 
 #Squash Practice2
+
+#Squash Merge Practice1
+
+#Squash Merge Practice2

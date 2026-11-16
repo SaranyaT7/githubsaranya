@@ -31,3 +31,7 @@ This line was added in Notepad++
 #Squash Merge Practice1
 
 #Squash Merge Practice2
+
+#Conflict Demo
+
+This line is created to understand the conflicts while merging contents from different branches.
